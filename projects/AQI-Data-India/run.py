@@ -228,7 +228,7 @@ def average_and_transpose(df):
     df.index = pd.to_datetime(df.index)
 
     # Calculate monthly average
-    monthly_df = df.resample("M").mean()
+    monthly_df = df.resample("ME").mean()
 
     # Format the date index to YYYY-MM format
     monthly_df.index = monthly_df.index.strftime("%Y-%m")
